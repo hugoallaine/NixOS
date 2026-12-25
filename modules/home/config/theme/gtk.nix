@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, config, ... }:
 {
   gtk = {
     enable = true;
@@ -7,6 +7,7 @@
       name = "WhiteSur-Dark";
       package = pkgs.whitesur-gtk-theme;
     };
+    gtk4.theme = config.gtk.theme;
     iconTheme = {
       #   name = "WhiteSur";
       #   package = pkgs.whitesur-icon-theme;

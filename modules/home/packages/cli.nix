@@ -29,5 +29,6 @@
 
     # AI
     codex
+    pkgs-unstable.claude-code
   ];
 }

@@ -6,7 +6,7 @@
     hyprpolkitagent
 
     # Web browser
-    firefox
+    brave
 
     # File manager
     thunar
