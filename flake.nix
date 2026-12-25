@@ -13,10 +13,7 @@
       url = "github:AvengeMedia/DankMaterialShell/stable";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    nix-monitor = {
-      url = "github:antonjah/nix-monitor";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
+    nix-monitor.url = "github:antonjah/nix-monitor";
     fuerteboote = {
       url = "github:hugoallaine/fuerteboote/v0.3.0";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -33,7 +30,7 @@
     let
       system = "x86_64-linux";
       commonArgs = {
-        inherit (inputs) hyprland;
+        inherit (inputs) hyprland minesddm;
         pkgs-unstable = import inputs.nixpkgs-unstable {
           inherit system;
           config.allowUnfree = true;
@@ -66,7 +63,6 @@
             inputs.fuerteboote.nixosModules.default
             inputs.minegrub-theme.nixosModules.default
             inputs.minegrub-world-sel-theme.nixosModules.default
-            inputs.minesddm.nixosModules.default
           ];
         };
 
@@ -91,7 +87,6 @@
             inputs.fuerteboote.nixosModules.default
             inputs.minegrub-theme.nixosModules.default
             inputs.minegrub-world-sel-theme.nixosModules.default
-            inputs.minesddm.nixosModules.default
           ];
         };
 
