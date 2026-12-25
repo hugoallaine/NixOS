@@ -1,9 +1,5 @@
-{ pkgs-unstable, ... }:
+{ ... }:
 {
-  # fuerteboote needs GRUB >= 2.14 (--disable-cli); NixOS 26.05 ships 2.12.
-  # shortcut: drop this overlay once on NixOS 26.11.
-  nixpkgs.overlays = [ (_: _: { grub2 = pkgs-unstable.grub2; }) ];
-
   boot.loader.grub = {
     enable = true;
     efiSupport = true;
