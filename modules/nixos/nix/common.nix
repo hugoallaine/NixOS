@@ -8,6 +8,13 @@
     ];
   };
 
+  # Weekly cleanup, keeps 30 days of generations
+  nix.gc = {
+    automatic = true;
+    dates = "weekly";
+    options = "--delete-older-than 30d";
+  };
+
   # Enable nix-ld for classic python environments
   programs.nix-ld.enable = true;
 }
