@@ -151,16 +151,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796597831,
-        "narHash": "sha256-0+alAFNExzEc5lzkO5pS/ve+EcHgNFC4/3WOM/mhK+0=",
+        "lastModified": 1798246007,
+        "narHash": "sha256-3MuCWkJMq8KBnSTFXS7Z9i1zAldtAc6c/IltImq1Hwc=",
         "owner": "hugoallaine",
         "repo": "fuerteboote",
-        "rev": "391d15670d5341c5021dbf9aa5208ceeb161a1b2",
+        "rev": "4323216e8d95ac83cd704283b6a3ebf24bf19894",
         "type": "github"
       },
       "original": {
         "owner": "hugoallaine",
-        "ref": "v0.3.0",
+        "ref": "v0.4.0",
         "repo": "fuerteboote",
         "type": "github"
       }

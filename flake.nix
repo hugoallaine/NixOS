@@ -15,7 +15,7 @@
     };
     nix-monitor.url = "github:antonjah/nix-monitor";
     fuerteboote = {
-      url = "github:hugoallaine/fuerteboote/v0.3.0";
+      url = "github:hugoallaine/fuerteboote/v0.4.0";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     minegrub-theme.url = "github:Lxtharia/minegrub-theme";
