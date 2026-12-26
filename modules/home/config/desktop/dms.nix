@@ -36,8 +36,8 @@
     ];
     remoteRevisionCommand = [
       "bash" "-l" "-c"
-      "curl -s https://api.github.com/repos/NixOS/nixpkgs/git/ref/heads/nixos-25.11 2>/dev/null | ${pkgs.jq}/bin/jq -r '.object.sha' 2>/dev/null | cut -c 1-7 || echo 'N/A'"
+      "curl -s https://api.github.com/repos/NixOS/nixpkgs/git/ref/heads/nixos-26.11 2>/dev/null | ${pkgs.jq}/bin/jq -r '.object.sha' 2>/dev/null | cut -c 1-7 || echo 'N/A'"
     ];
-    nixpkgsChannel = "nixos-25.11";
+    nixpkgsChannel = "nixos-26.11";
   };
 }

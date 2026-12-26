@@ -29,7 +29,7 @@
         {
           name = "nixos";
           lineTop = "allaine.cc";
-          lineBottom = "Version: 25.11";
+          lineBottom = "Version: 26.11";
           imgName = "nixos";
         }
       ];
